@@ -1,0 +1,43 @@
+{
+  "day_key": "2026-03-09",
+  "day_start_balance": 5000.81,
+  "day_start_equity": 5000.81,
+  "initial_balance": 5000.81,
+  "last_decision": {
+    "abs_dd_pct": "-0.0011",
+    "blocked_reason": "no_signal",
+    "daily_dd_pct": "-0.0011",
+    "diag": "v13_no_reclaim",
+    "equity": "4995.07",
+    "meta": "london_date=2026-03-09;as_range_pips=55.70;atr_pips=119.90;v13_meta={\"trend\": \"long\", \"lookback\": 96, \"max_entry_delay_bars\": 12, \"sweep_buffer_pips\": 0.2, \"sl_buffer_pips\": 0.2, \"min_sl_pips\": 6.0, \"max_sl_pips\": 35.0, \"min_minutes_before_exit\": 60, \"sl_bounds_hit\": false, \"entry_too_late_hit\": false}",
+    "signal": "none",
+    "spread_pips": "0.80",
+    "strategy": "B",
+    "symbol": "EURJPY",
+    "timestamp": "2026-03-09T20:00:10+00:00"
+  },
+  "last_order": {
+    "entry": "1.33267",
+    "entry_exec": "1.33271",
+    "lots": "0.19",
+    "retcode": 10009,
+    "retmsg": "Request executed",
+    "side": "SELL",
+    "sl": "1.33383",
+    "strategy": "B",
+    "symbol": "GBPUSD",
+    "timestamp": "2026-03-09T09:05:10+00:00",
+    "tp": "1.33058"
+  },
+  "last_trade_time": "2026-03-09T09:05:10+00:00",
+  "traded_symbols": {
+    "EURUSD": "2026-03-09T08:35:02+00:00",
+    "GBPUSD": "2026-03-09T09:05:10+00:00",
+    "USDCAD": "2026-03-09T04:00:02+00:00"
+  },
+  "traded_today_by_symbol": {
+    "EURUSD": "2026-03-09T08:35:02+00:00",
+    "GBPUSD": "2026-03-09T09:05:10+00:00",
+    "USDCAD": "2026-03-09T04:00:02+00:00"
+  }
+}

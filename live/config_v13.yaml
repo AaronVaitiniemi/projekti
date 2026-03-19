@@ -1,0 +1,92 @@
+mode: challenge  # challenge|funded
+symbols: [EURUSD, GBPUSD, USDJPY]
+timeframe: M5
+magic: 88013
+
+<<<<<<< HEAD
+strategy_pick: B
+strategy_b: v13
+
+# Start safer for 1–2 days, then move B to 0.01
+risk:
+  challenge: {A: 0.0, B: 0.0075}
+  funded: {A: 0.0, B: 0.005}
+
+limits:
+  max_spread_pips: {default: 2.0, JPY: 2.5}
+  max_entry_deviation_pips: {default: 4.0, JPY: 5.0}
+=======
+# Pick which strategy to trade:
+# A = v7 Asia/London (existing)
+# B = v8 breakout OR v13 (our sweep/reclaim)
+strategy_pick: B
+strategy_b: v13
+
+risk:
+  challenge: {A: 0.0, B: 0.005}
+  funded: {A: 0.0, B: 0.01}
+
+limits:
+  max_spread_pips: {default: 2.0, JPY: 2.5}
+  max_entry_deviation_pips: {default: 2.0, JPY: 3.0}
+>>>>>>> 832159dca6bc07fe4b77c373b51f9e702d4822ce
+  max_1_trade_per_symbol_per_day: true
+  daily_loss_cap_pct: 0.05
+  absolute_dd_cap_pct: 0.10
+  breach_buffer_pct: 0.002
+
+<<<<<<< HEAD
+=======
+# v13 knobs (passed via _strategy_cfg)
+>>>>>>> 832159dca6bc07fe4b77c373b51f9e702d4822ce
+TP_R: 1.0
+SL_BUFFER_PIPS: 1.0
+MIN_MINUTES_BEFORE_TIME_EXIT: 180
+MAX_TRADES_PER_DAY: 1
+MIN_SL_PIPS: 15
+MAX_SL_PIPS: 200
+<<<<<<< HEAD
+
+portfolio:
+  PORTFOLIO_MAX_OPEN_TRADES: 2
+  PORTFOLIO_MAX_TRADES_PER_DAY: 3
+  PORTFOLIO_DAILY_STOP_PCT: 0.02
+  PORTFOLIO_MAX_CONSEC_LOSSES: 2
+  PORTFOLIO_RESET_HOUR_UTC: 0
+=======
+# Optional if you want to tweak later:
+# M5_LOOKBACK_BARS: 96
+# SWEEP_BUFFER_PIPS: 0.0
+# MAX_ENTRY_DELAY_BARS: 12
+# EMA_SLOPE_LOOKBACK_H1: 24
+# MIN_TREND_DIST_ATR: 0.2
+# COOLDOWN_H1_BARS: 0
+>>>>>>> 832159dca6bc07fe4b77c373b51f9e702d4822ce
+
+news:
+  enabled: false
+  provider: "tradingeconomics"
+  block_minutes_before: 2
+  block_minutes_after: 2
+  high_impact_only: true
+  api_key: null
+<<<<<<< HEAD
+  cache_path: out_live_v13/news_cache.json
+=======
+  cache_path: out_live/news_cache.json
+>>>>>>> 832159dca6bc07fe4b77c373b51f9e702d4822ce
+
+execution:
+  deviation_points: 20
+  retry_seconds: 5
+  max_retries: 3
+
+loop:
+<<<<<<< HEAD
+  poll_seconds: 2
+=======
+  poll_seconds: 10
+>>>>>>> 832159dca6bc07fe4b77c373b51f9e702d4822ce
+  evaluate_on_new_m5_close: true
+
+out_dir: out_live_v13

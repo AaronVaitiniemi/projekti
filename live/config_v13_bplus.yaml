@@ -1,0 +1,107 @@
+mode: challenge  # challenge|funded
+symbols: [EURUSD, GBPUSD, USDJPY, USDCAD, EURJPY]
+
+timeframe: M5
+magic: 88013
+instance_name: TB1-ACC1
+
+# Pick which strategy to trade:
+# A = v7 Asia/London (existing)
+# B = v8 breakout OR v13 (our sweep/reclaim)
+strategy_pick: B
+strategy_b: v13
+
+enable_strategies:
+  A: false
+  B: true
+
+
+risk_symbol:
+  challenge:
+    EURUSD: 0.0040
+    GBPUSD: 0.0045
+    USDJPY: 0.0040
+    USDCAD: 0.0045
+    EURJPY: 0.0035
+  funded:
+    EURUSD: 0.0055
+    GBPUSD: 0.0060
+    USDJPY: 0.0055
+    USDCAD: 0.0075
+    EURJPY: 0.0048
+
+
+limits:
+  max_1_trade_per_symbol_per_day: true
+  daily_loss_cap_pct: 0.03
+  absolute_dd_cap_pct: 0.06
+  breach_buffer_pct: 0.002
+  max_entry_deviation_pips:
+    default: 6.0
+    JPY: 8.0
+  max_spread_pips:
+    default: 3.0
+    JPY: 3.5
+
+debug:
+  v13_reasons: true
+  v13_meta: true
+
+PORTFOLIO_MAX_CONSEC_LOSSES: 0
+
+PORTFOLIO_DAILY_STOP_PCT: 0.03
+PORTFOLIO_MAX_TRADES_PER_DAY: 5
+PORTFOLIO_MAX_OPEN_TRADES: 2
+PORTFOLIO_RESET_HOUR_UTC: 0
+
+portfolio:
+  PORTFOLIO_MAX_OPEN_TRADES: 2
+  PORTFOLIO_MAX_TRADES_PER_DAY: 5
+  PORTFOLIO_DAILY_STOP_PCT: 0.03
+  PORTFOLIO_MAX_CONSEC_LOSSES: 0
+  PORTFOLIO_RESET_HOUR_UTC: 0
+
+# v13 knobs (passed via _strategy_cfg)
+TP_R: 1.8
+SL_BUFFER_PIPS: 0.2
+MIN_MINUTES_BEFORE_TIME_EXIT: 60
+MAX_TRADES_PER_DAY: 1
+MIN_SL_PIPS: 6
+MAX_SL_PIPS: 35
+# Optional if you want to tweak later:
+# M5_LOOKBACK_BARS: 96
+# SWEEP_BUFFER_PIPS: 0.0
+# MAX_ENTRY_DELAY_BARS: 12
+# EMA_SLOPE_LOOKBACK_H1: 24
+# MIN_TREND_DIST_ATR: 0.2
+COOLDOWN_H1_BARS: 1
+H1_EMA_PERIOD: 50
+H1_ATR_PERIOD: 14
+EMA_SLOPE_LOOKBACK_H1: 12
+MAX_SIGNAL_AGE_MINUTES: 12
+
+news:
+  enabled: true
+  provider: forexfactory
+  block_minutes_before: 20
+  block_minutes_after: 20
+  high_impact_only: true
+  api_key: null
+  cache_path: out_live_acc1/news_cache.json
+  
+
+execution:
+  deviation_points: 20
+  retry_seconds: 5
+  max_retries: 3
+
+loop:
+  poll_seconds: 10
+  evaluate_on_new_m5_close: true
+
+out_dir: out_live_acc1_new
+
+mt5:
+  path: C:\MT5\Terminal_1\terminal64.exe
+  start_task_name: "StartMT5"
+  start_cooldown_seconds: 120

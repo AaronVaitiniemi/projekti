@@ -1,0 +1,30 @@
+mode: challenge  # challenge|funded
+symbols: [GBPUSD, USDJPY, EURJPY, AUDUSD]
+timeframe: M5
+magic: 88001
+risk:
+  challenge: {A: 0.0125, B: 0.0075}
+  funded: {A: 0.009, B: 0.005}
+limits:
+  max_spread_pips: {default: 2.0, JPY: 2.5}
+  max_entry_deviation_pips: {default: 2.0, JPY: 3.0}
+  max_1_trade_per_symbol_per_day: true
+  daily_loss_cap_pct: 0.05
+  absolute_dd_cap_pct: 0.10
+  breach_buffer_pct: 0.002
+news:
+  enabled: false
+  provider: "tradingeconomics"
+  block_minutes_before: 2
+  block_minutes_after: 2
+  high_impact_only: true
+  api_key: null
+  cache_path: out_live/news_cache.json
+execution:
+  deviation_points: 20
+  retry_seconds: 5
+  max_retries: 3
+loop:
+  poll_seconds: 10
+  evaluate_on_new_m5_close: true
+out_dir: out_live

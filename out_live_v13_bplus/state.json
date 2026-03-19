@@ -1,0 +1,52 @@
+{
+<<<<<<< Updated upstream
+  "day_key": "2026-03-07",
+  "day_start_balance": 5000.81,
+  "day_start_equity": 5000.81,
+=======
+  "day_key": "2026-03-03",
+  "day_start_balance": 5000.0,
+  "day_start_equity": 5000.0,
+>>>>>>> Stashed changes
+  "initial_balance": 5000.0,
+  "last_decision": {
+    "abs_dd_pct": "0.0002",
+    "blocked_reason": "no_signal",
+    "daily_dd_pct": "0.0000",
+<<<<<<< Updated upstream
+    "diag": "v13_trend_fail_slope",
+    "equity": "5000.81",
+    "meta": "london_date=2026-03-06;as_range_pips=33.90;atr_pips=122.52;v13_meta={\"h1_idx\": 191, \"atr\": 0.24935714285713978, \"ema\": 182.84520327416482, \"slope\": -0.020972100658497084}",
+    "signal": "none",
+    "spread_pips": "1.40",
+    "strategy": "B",
+    "symbol": "EURJPY",
+    "timestamp": "2026-03-06T23:54:59+00:00"
+=======
+    "diag": "v13_no_sweep",
+    "equity": "5000.00",
+    "meta": "london_date=2026-03-03;as_range_pips=55.60;atr_pips=131.96;v13_meta={\"trend\": \"short\", \"lookback\": 96, \"max_entry_delay_bars\": 12, \"sweep_buffer_pips\": 0.2, \"sl_buffer_pips\": 0.2, \"min_sl_pips\": 6.0, \"max_sl_pips\": 35.0, \"min_minutes_before_exit\": 60, \"sl_bounds_hit\": false, \"entry_too_late_hit\": false}",
+    "signal": "none",
+    "spread_pips": "0.90",
+    "strategy": "B",
+    "symbol": "EURJPY",
+    "timestamp": "2026-03-03T17:45:09+00:00"
+>>>>>>> Stashed changes
+  },
+  "last_order": {
+    "entry": "182.88900",
+    "entry_exec": "182.89200",
+    "lots": "0.46",
+    "retcode": 10009,
+    "retmsg": "Request executed",
+    "side": "SELL",
+    "sl": "182.94900",
+    "strategy": "B",
+    "symbol": "EURJPY",
+    "timestamp": "2026-03-06T18:55:02+00:00",
+    "tp": "182.78100"
+  },
+  "last_trade_time": "2026-03-06T18:55:02+00:00",
+  "traded_symbols": {},
+  "traded_today_by_symbol": {}
+}

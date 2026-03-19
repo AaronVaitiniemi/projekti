@@ -1,0 +1,4 @@
+{
+  "tests/test_data_service.py::test_load_bars_sorts_by_timestamp": true,
+  "tests/test_data_service.py::test_load_bars_filters_invalid_prices": true
+}

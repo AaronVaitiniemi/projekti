@@ -1,0 +1,40 @@
+{
+  "day_key": "2026-03-10",
+  "day_start_balance": 4993.15,
+  "day_start_equity": 5006.51,
+  "initial_balance": 4995.07,
+  "last_decision": {
+    "abs_dd_pct": "-0.0057",
+    "blocked_reason": "no_signal",
+    "daily_dd_pct": "-0.0080",
+    "diag": "v13_already_traded_today",
+    "equity": "4966.56",
+    "meta": "london_date=2026-03-10;as_range_pips=57.50;atr_pips=116.39",
+    "signal": "none",
+    "spread_pips": "0.90",
+    "strategy": "B",
+    "symbol": "EURJPY",
+    "timestamp": "2026-03-10T09:16:13+00:00"
+  },
+  "last_order": {
+    "entry": "183.24400",
+    "entry_exec": "183.26600",
+    "lots": "0.27",
+    "retcode": 10009,
+    "retmsg": "Request executed",
+    "side": "BUY",
+    "sl": "183.14400",
+    "strategy": "B",
+    "symbol": "EURJPY",
+    "timestamp": "2026-03-10T04:20:08+00:00",
+    "tp": "183.42400"
+  },
+  "last_trade_time": "2026-03-10T04:20:08+00:00",
+  "traded_symbols": {
+    "EURJPY": "2026-03-10T04:20:08+00:00",
+    "USDJPY": "2026-03-09T22:35:05+00:00"
+  },
+  "traded_today_by_symbol": {
+    "EURJPY": "2026-03-10T04:35:27+00:00"
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "input": {
+    "mt5_csv": "data\\GBPUSD_M5_202501020000_202512312355.csv",
+    "tick_csv": "data\\GBPUSD_M5_full_clean.csv",
+    "start": "2025-01-02",
+    "end": "2025-12-31"
+  },
+  "counts": {
+    "mt5_total": 74250,
+    "tick_total": 74133,
+    "overlap": 74073,
+    "missing_in_mt5": 60,
+    "missing_in_tick": 177
+  },
+  "meta": {
+    "mt5": {
+      "source": "mt5",
+      "dupe_rows": 0
+    },
+    "tick": {
+      "source": "tick_bid",
+      "dupe_rows": 0
+    }
+  },
+  "diff_thresholds": {
+    "high": {
+      "pct_gt_0.2": 2.3800845112254128,
+      "pct_gt_0.5": 0.843762234552401,
+      "pct_gt_1.0": 0.27000391505676835
+    },
+    "low": {
+      "pct_gt_0.2": 2.181631633658688,
+      "pct_gt_0.5": 0.766811118761222,
+      "pct_gt_1.0": 0.24030348440052382
+    },
+    "close": {
+      "pct_gt_0.2": 1.8076762113050637,
+      "pct_gt_0.5": 0.5683582411944973,
+      "pct_gt_1.0": 0.2592037584544976
+    }
+  },
+  "range_stats": {
+    "mt5": {
+      "min": 0.0,
+      "max": 119.10000000000086,
+      "mean": 4.718850323329692,
+      "median": 3.9999999999995595,
+      "p95": 10.399999999999299
+    },
+    "tick": {
+      "min": 0.0,
+      "max": 119.10000000000086,
+      "mean": 4.6666707167253945,
+      "median": 3.900000000001125,
+      "p95": 10.300000000000864
+    },
+    "diff": {
+      "min": -1.2999999999996348,
+      "max": 11.799999999999589,
+      "mean": 0.05217960660429704,
+      "median": 0.0,
+      "p95": 0.20000000000131024
+    },
+    "abs_diff": {
+      "min": 0.0,
+      "max": 11.799999999999589,
+      "mean": 0.05222820730900727,
+      "median": 0.0,
+      "p95": 0.20000000000131024
+    }
+  },
+  "diff_stats": {
+    "open_abs": {
+      "min": 0.0,
+      "max": 20.299999999999763,
+      "mean": 0.11747060332374858,
+      "median": 0.0,
+      "p95": 0.5000000000010552
+    },
+    "high_abs": {
+      "min": 0.0,
+      "max": 11.799999999999589,
+      "mean": 0.026869439606873283,
+      "median": 0.0,
+      "p95": 0.10000000000065512
+    },
+    "low_abs": {
+      "min": 0.0,
+      "max": 9.600000000000719,
+      "mean": 0.025358767702133987,
+      "median": 0.0,
+      "p95": 0.10000000000065512
+    },
+    "close_abs": {
+      "min": 0.0,
+      "max": 18.000000000000238,
+      "mean": 0.03285002632538176,
+      "median": 0.0,
+      "p95": 0.10000000000065512
+    }
+  },
+  "top_outliers": [
+    {
+      "timestamp": "2025-05-02 00:00:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 18.000000000000238,
+      "max_abs_diff_pips": 18.000000000000238
+    },
+    {
+      "timestamp": "2025-04-18 00:10:00",
+      "diff_high_pips": 11.799999999999589,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 1.1999999999989797,
+      "max_abs_diff_pips": 11.799999999999589
+    },
+    {
+      "timestamp": "2025-06-16 00:10:00",
+      "diff_high_pips": 11.499999999999844,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 11.499999999999844
+    },
+    {
+      "timestamp": "2025-04-16 00:00:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -9.600000000000719,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 9.600000000000719
+    },
+    {
+      "timestamp": "2025-04-17 00:20:00",
+      "diff_high_pips": 6.800000000000139,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 9.599999999998499,
+      "max_abs_diff_pips": 9.599999999998499
+    },
+    {
+      "timestamp": "2025-01-17 09:00:00",
+      "diff_high_pips": 9.599999999998499,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 9.599999999998499
+    },
+    {
+      "timestamp": "2025-04-14 00:05:00",
+      "diff_high_pips": 9.200000000000319,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 9.200000000000319
+    },
+    {
+      "timestamp": "2025-04-25 00:10:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -7.999999999999119,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 7.999999999999119
+    },
+    {
+      "timestamp": "2025-02-04 00:00:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -7.899999999998464,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 7.899999999998464
+    },
+    {
+      "timestamp": "2025-09-18 00:05:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -7.399999999999629,
+      "diff_close_pips": -0.1999999999990898,
+      "max_abs_diff_pips": 7.399999999999629
+    },
+    {
+      "timestamp": "2025-12-24 00:05:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": -7.299999999998974,
+      "max_abs_diff_pips": 7.299999999998974
+    },
+    {
+      "timestamp": "2025-08-20 00:00:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -7.099999999999884,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 7.099999999999884
+    },
+    {
+      "timestamp": "2025-05-15 00:35:00",
+      "diff_high_pips": 0.8000000000008001,
+      "diff_low_pips": -6.999999999999229,
+      "diff_close_pips": 0.5999999999994898,
+      "max_abs_diff_pips": 6.999999999999229
+    },
+    {
+      "timestamp": "2025-04-03 00:40:00",
+      "diff_high_pips": 6.800000000000139,
+      "diff_low_pips": -0.40000000000040004,
+      "diff_close_pips": 6.800000000000139,
+      "max_abs_diff_pips": 6.800000000000139
+    },
+    {
+      "timestamp": "2025-11-03 00:05:00",
+      "diff_high_pips": 6.299999999999084,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 6.399999999999739,
+      "max_abs_diff_pips": 6.399999999999739
+    },
+    {
+      "timestamp": "2025-12-11 00:00:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -6.099999999999994,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 6.099999999999994
+    },
+    {
+      "timestamp": "2025-06-10 00:25:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -5.9000000000009045,
+      "diff_close_pips": -1.500000000000945,
+      "max_abs_diff_pips": 5.9000000000009045
+    },
+    {
+      "timestamp": "2025-04-07 00:45:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -5.9000000000009045,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 5.9000000000009045
+    },
+    {
+      "timestamp": "2025-04-17 00:25:00",
+      "diff_high_pips": 5.899999999998684,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 5.899999999998684
+    },
+    {
+      "timestamp": "2025-11-10 00:05:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -5.800000000000249,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 5.800000000000249
+    },
+    {
+      "timestamp": "2025-08-26 00:00:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": -5.800000000000249,
+      "max_abs_diff_pips": 5.800000000000249
+    },
+    {
+      "timestamp": "2025-07-31 00:00:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": -5.699999999999594,
+      "max_abs_diff_pips": 5.699999999999594
+    },
+    {
+      "timestamp": "2025-04-29 00:05:00",
+      "diff_high_pips": 3.4000000000000696,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 5.599999999998939,
+      "max_abs_diff_pips": 5.599999999998939
+    },
+    {
+      "timestamp": "2025-06-10 00:05:00",
+      "diff_high_pips": 5.1000000000001044,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 5.399999999999849,
+      "max_abs_diff_pips": 5.399999999999849
+    },
+    {
+      "timestamp": "2025-08-11 00:25:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -5.300000000001415,
+      "diff_close_pips": -0.30000000000196536,
+      "max_abs_diff_pips": 5.300000000001415
+    },
+    {
+      "timestamp": "2025-06-10 00:10:00",
+      "diff_high_pips": 5.299999999999194,
+      "diff_low_pips": -0.7999999999985796,
+      "diff_close_pips": -0.1999999999990898,
+      "max_abs_diff_pips": 5.299999999999194
+    },
+    {
+      "timestamp": "2025-05-12 00:40:00",
+      "diff_high_pips": 3.900000000001125,
+      "diff_low_pips": -5.299999999999194,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 5.299999999999194
+    },
+    {
+      "timestamp": "2025-06-17 00:05:00",
+      "diff_high_pips": 1.9999999999997797,
+      "diff_low_pips": -5.299999999999194,
+      "diff_close_pips": 2.900000000001235,
+      "max_abs_diff_pips": 5.299999999999194
+    },
+    {
+      "timestamp": "2025-09-17 00:00:00",
+      "diff_high_pips": 0.9999999999998899,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": -5.199999999998539,
+      "max_abs_diff_pips": 5.199999999998539
+    },
+    {
+      "timestamp": "2025-05-09 00:05:00",
+      "diff_high_pips": 3.2999999999994145,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 5.1000000000001044,
+      "max_abs_diff_pips": 5.1000000000001044
+    },
+    {
+      "timestamp": "2025-04-09 00:55:00",
+      "diff_high_pips": 5.1000000000001044,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 5.1000000000001044
+    },
+    {
+      "timestamp": "2025-04-30 00:05:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": -5.00000000000167,
+      "max_abs_diff_pips": 5.00000000000167
+    },
+    {
+      "timestamp": "2025-04-14 00:35:00",
+      "diff_high_pips": 0.700000000000145,
+      "diff_low_pips": -4.999999999999449,
+      "diff_close_pips": -3.8000000000004697,
+      "max_abs_diff_pips": 4.999999999999449
+    },
+    {
+      "timestamp": "2025-08-12 00:45:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -4.8000000000003595,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 4.8000000000003595
+    },
+    {
+      "timestamp": "2025-10-13 00:30:00",
+      "diff_high_pips": 4.699999999999704,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 4.699999999999704,
+      "max_abs_diff_pips": 4.699999999999704
+    },
+    {
+      "timestamp": "2025-01-14 00:05:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -4.599999999999049,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 4.599999999999049
+    },
+    {
+      "timestamp": "2025-04-09 00:00:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 4.500000000000615,
+      "max_abs_diff_pips": 4.500000000000615
+    },
+    {
+      "timestamp": "2025-09-24 00:10:00",
+      "diff_high_pips": 0.9999999999998899,
+      "diff_low_pips": -4.500000000000615,
+      "diff_close_pips": 0.9999999999998899,
+      "max_abs_diff_pips": 4.500000000000615
+    },
+    {
+      "timestamp": "2025-06-30 00:00:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 4.500000000000615,
+      "max_abs_diff_pips": 4.500000000000615
+    },
+    {
+      "timestamp": "2025-04-15 00:00:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -4.500000000000615,
+      "diff_close_pips": -0.10000000000065512,
+      "max_abs_diff_pips": 4.500000000000615
+    },
+    {
+      "timestamp": "2025-04-07 00:35:00",
+      "diff_high_pips": 4.3999999999999595,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 4.3999999999999595
+    },
+    {
+      "timestamp": "2025-05-09 00:25:00",
+      "diff_high_pips": 4.3999999999999595,
+      "diff_low_pips": -2.000000000002,
+      "diff_close_pips": -0.8000000000008001,
+      "max_abs_diff_pips": 4.3999999999999595
+    },
+    {
+      "timestamp": "2025-05-06 00:10:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": -4.3999999999999595,
+      "max_abs_diff_pips": 4.3999999999999595
+    },
+    {
+      "timestamp": "2025-07-01 00:25:00",
+      "diff_high_pips": 0.20000000000131024,
+      "diff_low_pips": -4.3999999999999595,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 4.3999999999999595
+    },
+    {
+      "timestamp": "2025-11-17 00:05:00",
+      "diff_high_pips": 1.100000000000545,
+      "diff_low_pips": -4.100000000000215,
+      "diff_close_pips": 0.4999999999988347,
+      "max_abs_diff_pips": 4.100000000000215
+    },
+    {
+      "timestamp": "2025-04-22 00:10:00",
+      "diff_high_pips": 4.100000000000215,
+      "diff_low_pips": -0.2999999999997449,
+      "diff_close_pips": 0.5000000000010552,
+      "max_abs_diff_pips": 4.100000000000215
+    },
+    {
+      "timestamp": "2025-10-23 00:05:00",
+      "diff_high_pips": 0.0,
+      "diff_low_pips": -4.099999999997994,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 4.099999999997994
+    },
+    {
+      "timestamp": "2025-01-14 00:45:00",
+      "diff_high_pips": 1.2000000000012,
+      "diff_low_pips": -0.8999999999992347,
+      "diff_close_pips": 3.9999999999995595,
+      "max_abs_diff_pips": 3.9999999999995595
+    },
+    {
+      "timestamp": "2025-04-04 00:05:00",
+      "diff_high_pips": 3.9999999999995595,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": 0.0,
+      "max_abs_diff_pips": 3.9999999999995595
+    },
+    {
+      "timestamp": "2025-12-29 00:10:00",
+      "diff_high_pips": 3.900000000001125,
+      "diff_low_pips": 0.0,
+      "diff_close_pips": -0.6999999999979245,
+      "max_abs_diff_pips": 3.900000000001125
+    }
+  ]
+}

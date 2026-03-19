@@ -1,0 +1,45 @@
+2026-02-18 11:53:00,049 INFO News cache missing.
+2026-02-18 11:53:00,049 INFO News cache refresh skipped: no api_key configured.
+2026-02-18 11:53:00,049 INFO News cache unavailable or stale on startup.
+2026-02-18 11:53:00,106 INFO Starting live runner in challenge mode. dry_run=True
+2026-02-18 11:53:01,259 INFO ATR fallback used: daily_4
+2026-02-18 11:53:01,268 INFO Cycle EURUSD ts=2026-02-18T13:52:55+00:00 spread=0.20 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=no_signal as_range_pips=17.00 atr_pips=37.72 B:signal diag=signal_generated as_range_pips=17.00 atr_pips=37.72
+2026-02-18 11:53:01,275 INFO ATR fallback used: daily_4
+2026-02-18 11:53:01,290 INFO Cycle GBPUSD ts=2026-02-18T13:52:55+00:00 spread=0.20 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=no_signal as_range_pips=35.00 atr_pips=70.22 B:no_signal diag=no_signal as_range_pips=35.00 atr_pips=70.22
+2026-02-18 11:53:01,306 INFO ATR fallback used: daily_4
+2026-02-18 11:53:01,306 INFO Cycle USDJPY ts=2026-02-18T13:52:55+00:00 spread=0.40 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=no_signal as_range_pips=63.30 atr_pips=97.50 B:no_signal diag=no_signal as_range_pips=63.30 atr_pips=97.50
+2026-02-18 11:55:01,791 INFO ATR fallback used: daily_4
+2026-02-18 11:55:01,798 INFO Trade limit reached for EURUSD
+2026-02-18 11:55:01,798 INFO Cycle EURUSD ts=2026-02-18T13:55:01+00:00 spread=0.30 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=already_traded_today as_range_pips=17.00 atr_pips=37.72 B:blocked diag=already_traded_today as_range_pips=17.00 atr_pips=37.72
+2026-02-18 11:55:01,807 INFO ATR fallback used: daily_4
+2026-02-18 11:55:01,823 INFO Cycle GBPUSD ts=2026-02-18T13:55:01+00:00 spread=0.30 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=no_signal as_range_pips=35.00 atr_pips=70.22 B:no_signal diag=no_signal as_range_pips=35.00 atr_pips=70.22
+2026-02-18 11:55:01,840 INFO ATR fallback used: daily_4
+2026-02-18 11:55:01,840 INFO Cycle USDJPY ts=2026-02-18T13:55:01+00:00 spread=0.30 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=no_signal as_range_pips=63.30 atr_pips=97.50 B:no_signal diag=no_signal as_range_pips=63.30 atr_pips=97.50
+2026-02-18 12:00:03,076 INFO ATR fallback used: daily_4
+2026-02-18 12:00:03,076 INFO Trade limit reached for EURUSD
+2026-02-18 12:00:03,088 INFO Cycle EURUSD ts=2026-02-18T14:00:01+00:00 spread=0.30 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=already_traded_today as_range_pips=17.00 atr_pips=37.72 B:blocked diag=already_traded_today as_range_pips=17.00 atr_pips=37.72
+2026-02-18 12:00:03,107 INFO ATR fallback used: daily_4
+2026-02-18 12:00:03,107 INFO Cycle GBPUSD ts=2026-02-18T14:00:01+00:00 spread=0.20 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=no_signal as_range_pips=35.00 atr_pips=70.22 B:no_signal diag=no_signal as_range_pips=35.00 atr_pips=70.22
+2026-02-18 12:00:03,120 INFO ATR fallback used: daily_4
+2026-02-18 12:00:03,120 INFO Cycle USDJPY ts=2026-02-18T14:00:01+00:00 spread=0.30 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=no_signal as_range_pips=63.30 atr_pips=97.42 B:no_signal diag=no_signal as_range_pips=63.30 atr_pips=97.42
+2026-02-18 12:05:04,607 INFO ATR fallback used: daily_4
+2026-02-18 12:05:04,607 INFO Trade limit reached for EURUSD
+2026-02-18 12:05:04,607 INFO Cycle EURUSD ts=2026-02-18T14:05:03+00:00 spread=0.30 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=already_traded_today as_range_pips=17.00 atr_pips=37.72 B:blocked diag=already_traded_today as_range_pips=17.00 atr_pips=37.72
+2026-02-18 12:05:04,622 INFO ATR fallback used: daily_4
+2026-02-18 12:05:04,634 INFO Cycle GBPUSD ts=2026-02-18T14:05:03+00:00 spread=0.20 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=no_signal as_range_pips=35.00 atr_pips=70.22 B:no_signal diag=no_signal as_range_pips=35.00 atr_pips=70.22
+2026-02-18 12:05:04,639 INFO ATR fallback used: daily_4
+2026-02-18 12:05:04,639 INFO Cycle USDJPY ts=2026-02-18T14:05:03+00:00 spread=0.30 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=no_signal as_range_pips=63.30 atr_pips=97.42 B:no_signal diag=no_signal as_range_pips=63.30 atr_pips=97.42
+^C2026-02-18 12:08:21,163 INFO News cache missing.
+2026-02-18 12:08:21,163 INFO News cache refresh skipped: no api_key configured.
+2026-02-18 12:08:21,163 INFO News cache unavailable or stale on startup.
+2026-02-18 12:08:21,179 INFO Starting live runner in challenge mode. dry_run=True
+2026-02-18 12:08:21,664 INFO ATR fallback used: daily_4
+2026-02-18 12:08:21,664 INFO Trade limit reached for EURUSD
+2026-02-18 12:08:21,678 INFO Cycle EURUSD ts=2026-02-18T14:08:20+00:00 spread=0.30 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=already_traded_today as_range_pips=17.00 atr_pips=37.72 B:blocked diag=already_traded_today as_range_pips=17.00 atr_pips=37.72
+2026-02-18 12:10:01,851 INFO ATR fallback used: daily_4
+2026-02-18 12:10:01,866 INFO Trade limit reached for EURUSD
+2026-02-18 12:10:01,866 INFO Cycle EURUSD ts=2026-02-18T14:10:01+00:00 spread=0.20 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=already_traded_today as_range_pips=17.00 atr_pips=37.72 B:blocked diag=already_traded_today as_range_pips=17.00 atr_pips=37.72
+2026-02-18 12:15:02,347 INFO ATR fallback used: daily_4
+2026-02-18 12:15:02,347 INFO Trade limit reached for EURUSD
+2026-02-18 12:15:02,347 INFO Cycle EURUSD ts=2026-02-18T14:15:00+00:00 spread=0.30 equity=100000.00 daily_dd=0.0000 abs_dd=0.0000 A:no_signal diag=already_traded_today as_range_pips=17.00 atr_pips=37.72 B:blocked diag=already_traded_today as_range_pips=17.00 atr_pips=37.72
+^C

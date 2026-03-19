@@ -1,0 +1,30 @@
+# Data (keep local only)
+data/
+ticks/
+market_data/
+
+# Common large data formats
+*.csv
+*.parquet
+*.h5
+*.feather
+
+!out_live/trades.csv
+!out_live/decisions.csv
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Env / secrets
+.env
+.venv/
+<<<<<<< HEAD
+out_live/decisions.csv
+out_live/state.json
+=======
+out_live/logs/live.log
+out_live/decisions.csv
+>>>>>>> 832159dca6bc07fe4b77c373b51f9e702d4822ce
+out_live_v13/state.json
+out_live_v13/logs/live.log
